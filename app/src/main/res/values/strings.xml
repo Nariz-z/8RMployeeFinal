@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">8RMployee</string>
+    <string name="app_name_styled">
+        <font color='#4CAF50'>8</font><font color='#1976D2'>RM</font><font color='#FFC107'>ployee</font>
+    </string>
+    <string name="image_description">8RM Logo</string>
+    <string name="record_ms">Record Management System</string>
+
+    <string name="admin">
+        <font color='#CCA734'>Admin PIN</font></string>
+    <string name="login">LOG IN</string>
+    <string name="company">8RM Utility Projects Construction"</string>
+
+    <string name="overview1">
+        8RM Utility Projects Construction was founded in December 2021 with the goal of providing more effective services at the most affordable prices, meeting deadlines, and maintaining high standards of quality.&#10;&#10;Personnel with vast expertise in construction, engineering, management, design, technical services, and facilities management lead and work at 8RM Utility Projects Construction years of management and executive duties on top.&#10;&#10;The goal of 8RM Utility Projects Construction is to promote high-quality services while adopting strict safety measures, methodical job execution, adherence to standards, and on-time service delivery.</string>
+
+    <string name="vision_text">To provide top-tier design, structural engineering, and construction services as a
+renowned general construction firm.</string>
+    <string name="mission_text">Our goal is to satisfy all of our stakeholders by providing construction excellence
+via the development of our team members.&#10;</string>
+
+    <string name="project_quality_plan">
+    •<b>Quality Objectives:</b>\n
+    • Achieve a minimum 95% client satisfaction\n
+    • Ensure 100% compliance with local and international codes\n
+    • Reduce rework and defects\n\n
+
+    <b>Quality Control Procedures:</b>\n
+    • Assign a dedicated quality assurance team responsible for monitoring quality standards\n
+    • Define project standards and specifications based on client requirements and industry best practices\n
+    • Conduct tests on materials and workmanship to verify compliance with specifications\n
+    • Maintain detailed records of inspections, test results, and corrective actions taken\n\n
+
+    <b>Quality Control Activities:</b>\n
+    • Regular Audits: Conduct weekly audits to assess adherence to quality standards\n
+    • Non-Conformance Reporting: Implement a system for reporting and addressing non-conformance issues promptly\n
+    • Corrective Actions: Define procedures for corrective actions, including responsible parties and timelines\n\n
+
+    <b>Training and Communication:</b>\n
+    • Provide ongoing training for staff on quality standards and procedures\n
+    • Facilitate open communication channels for team members to report quality concerns\n\n
+
+    <b>Client Involvement:</b>\n
+    • Involve clients in key quality reviews to ensure their expectations are being met\n
+    • Schedule regular updates and feedback sessions to keep clients informed of progress\n\n
+
+    <b>Continuous Improvement:</b>\n
+    • Review and analyze quality performance metrics regularly\n
+    • Use feedback and lessons learned to refine quality control processes for future projects
+</string>
+
+    <string name="services_offered_civil">
+    <b>CIVIL, STRUCTURAL AND ARCHITECTURAL WORKS</b>\n\n
+    • Site Development\n
+    • Earthworks\n
+    • Truss / Beam and Steel Works\n
+    • Road and pavement construction\n
+    • Dry wall and Acoustic/Laminated Ceiling Installation\n
+    • Tiling Works\n
+    • Roofing Works\n
+    • CHB Laying and Concreting Works\n
+    • Painting and Waterproofing Works\n
+    • Glass and Aluminum Works\n
+    • Steel Fabrication Works
+</string>
+
+    <string name="services_offered_mechanical">
+    <b>MECHANICAL WORKS</b>\n\n
+    • Air Conditioning System from air cooled, water cooled, VRV/VRF \n
+      systems and to small types of units\n
+    • Chilled and Cooling Water Piping Works\n
+    • Compressed Dry Air Piping Works\n
+    • Process Piping Works\n
+    • Fire Protection System Works\n
+    • Lift and Conveyance System Works\n
+    • Stair Pressurization and Smoke Evacuation System Works\n
+    • Plumbing Works\n
+    • Ducting Works\n
+    • Preventive Maintenance of Mechanical Equipments
+</string>
+
+    <string name="services_offered_electrical">
+    <b>ELECTRICAL AND ELECTRONIC WORKS</b>\n\n
+    • Incoming Power and Unit Substation\n
+    • Solar Power System\n
+    • Power Distribution System for Residential, Commercial and Industrial\n
+    • Overhead/Underground Power Distribution System\n
+    • Secondary works and Production Equipment Power Supply\n
+    • Panel boards and MCC Sales\n
+    • Preventive Maintenance of Electrical Equipment\n
+    • Lightning Protection and Grounding System\n
+    • Fire Detection and Alarm System \n
+    • LAN, PABX, CCTV and Telephone System
+</string>
+
+    <string-array name="employee_positions">
+        <item>Engineer</item>
+        <item>Technician</item>
+        <item>Project In-Charge</item>
+        <item>Project Engineer</item>
+        <item>Office Manager</item>
+        <item>Liaison Officer</item>
+        <item>Manager</item>
+        <item>Project Manager</item>
+        <item>Document Controller</item>
+        <item>Supervisor</item>
+        <item>Safety Officer</item>
+        <item>Foreman</item>
+        <item>Lead-Man Technician</item>
+    </string-array>
+
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+</resources>

@@ -1,0 +1,380 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@drawable/dialog_background"
+    tools:context=".Navigation.EmployeeDetailsDialogFragment">
+
+    <!-- Fixed Header Section -->
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:paddingStart="20dp"
+        android:paddingEnd="20dp"
+        android:paddingTop="16dp"
+        android:paddingBottom="16dp"
+        android:background="@drawable/dialog_header_background"
+        android:elevation="4dp">
+
+        <TextView
+            android:id="@+id/employee_details_title"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_centerInParent="true"
+            android:text="EMPLOYEE DETAILS"
+            android:textColor="@android:color/black"
+            android:textSize="18sp"
+            android:textStyle="bold" />
+
+        <ImageView
+            android:id="@+id/button_close"
+            android:layout_width="24dp"
+            android:layout_height="24dp"
+            android:src="@android:drawable/ic_menu_close_clear_cancel"
+            app:tint="@android:color/darker_gray"
+            android:layout_alignParentEnd="true"
+            android:layout_centerVertical="true"
+            android:contentDescription="Close" />
+
+    </RelativeLayout>
+
+    <!-- Scrollable Content Area -->
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:clipToPadding="false"
+        android:paddingTop="12dp"
+        android:paddingBottom="12dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:paddingStart="20dp"
+            android:paddingEnd="20dp"
+            android:paddingTop="8dp"
+            android:paddingBottom="8dp">
+
+            <!-- ID moved here inside scrollable area -->
+            <TextView
+                android:id="@+id/textViewDetailId"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="20dp"
+                android:textColor="@android:color/darker_gray"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                tools:text="ID: XX" />
+
+            <!-- Row 1: First Name and Last Name -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal">
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:orientation="vertical"
+                    android:layout_marginEnd="8dp">
+                    <LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:orientation="horizontal">
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="First Name:" android:textColor="@android:color/black" android:textSize="14sp"/>
+                    </LinearLayout>
+                    <TextView android:id="@+id/textViewDetailFirstName" android:layout_width="match_parent" android:layout_height="44dp" android:layout_marginTop="4dp" android:layout_marginBottom="12dp" android:background="@drawable/input_field_background" android:paddingStart="12dp" android:paddingEnd="12dp" android:gravity="center_vertical" android:textColor="@android:color/darker_gray" android:textSize="14sp" tools:text="Ruth Ann" />
+                </LinearLayout>
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:orientation="vertical"
+                    android:layout_marginStart="8dp">
+                    <LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:orientation="horizontal">
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Last Name:" android:textColor="@android:color/black" android:textSize="14sp"/>
+                    </LinearLayout>
+                    <TextView android:id="@+id/textViewDetailLastName" android:layout_width="match_parent" android:layout_height="44dp" android:layout_marginTop="4dp" android:layout_marginBottom="12dp" android:background="@drawable/input_field_background" android:paddingStart="12dp" android:paddingEnd="12dp" android:gravity="center_vertical" android:textColor="@android:color/darker_gray" android:textSize="14sp" tools:text="Concepcion" />
+                </LinearLayout>
+            </LinearLayout>
+
+            <!-- Row 2: Address and Position -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal">
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:orientation="vertical"
+                    android:layout_marginEnd="8dp">
+                    <LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:orientation="horizontal">
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Address:" android:textColor="@android:color/black" android:textSize="14sp"/>
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text=" *" android:textColor="@android:color/holo_red_dark" android:textStyle="bold"/>
+                    </LinearLayout>
+                    <EditText android:id="@+id/textViewDetailAddress" android:inputType="textPostalAddress" android:layout_width="match_parent" android:layout_height="44dp" android:layout_marginTop="4dp" android:layout_marginBottom="12dp" android:background="@drawable/input_field_background" android:paddingStart="12dp" android:paddingEnd="12dp" android:gravity="center_vertical" android:textColor="@android:color/black" android:textSize="14sp" tools:text="Cebu City, Philippines" />
+                </LinearLayout>
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:orientation="vertical"
+                    android:layout_marginStart="8dp">
+                    <LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:orientation="horizontal">
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Position:" android:textColor="@android:color/black" android:textSize="14sp"/>
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text=" *" android:textColor="@android:color/holo_red_dark" android:textStyle="bold"/>
+                    </LinearLayout>
+                    <Spinner
+                        android:id="@+id/spinnerDetailPosition"
+                        android:layout_width="match_parent"
+                        android:layout_height="44dp"
+                        android:layout_marginTop="4dp"
+                        android:layout_marginBottom="12dp"
+                        android:background="@drawable/input_field_background"
+                        android:spinnerMode="dropdown"/>
+                </LinearLayout>
+            </LinearLayout>
+
+            <LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:orientation="horizontal">
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Email:" android:textColor="@android:color/black" android:textSize="14sp"/>
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text=" *" android:textColor="@android:color/holo_red_dark" android:textStyle="bold"/>
+            </LinearLayout>
+            <EditText
+                android:id="@+id/textViewDetailEmail"
+                android:inputType="textEmailAddress"
+                android:layout_width="match_parent"
+                android:layout_height="44dp"
+                android:layout_marginTop="4dp"
+                android:layout_marginBottom="12dp"
+                android:background="@drawable/input_field_background"
+                android:paddingStart="12dp"
+                android:paddingEnd="12dp"
+                android:gravity="center_vertical"
+                android:textColor="@android:color/black"
+                android:textSize="14sp"
+                android:hint="example@email.com"
+                tools:text="employee@example.com" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal">
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:orientation="vertical"
+                    android:layout_marginEnd="8dp">
+                    <LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:orientation="horizontal">
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Contact No.:" android:textColor="@android:color/black" android:textSize="14sp"/>
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text=" *" android:textColor="@android:color/holo_red_dark" android:textStyle="bold"/>
+                    </LinearLayout>
+                    <EditText android:id="@+id/textViewDetailContact" android:inputType="phone" android:layout_width="match_parent" android:layout_height="44dp" android:layout_marginTop="4dp" android:layout_marginBottom="12dp" android:background="@drawable/input_field_background" android:paddingStart="12dp" android:paddingEnd="12dp" android:gravity="center_vertical" android:textColor="@android:color/black" android:textSize="14sp" tools:text="+63 912 345 6789" />
+                </LinearLayout>
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:orientation="vertical"
+                    android:layout_marginStart="8dp">
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Birth Date:" android:textColor="@android:color/black" android:textSize="14sp"/>
+                    <TextView android:id="@+id/textViewDetailBirthDate" android:focusable="false" android:layout_width="match_parent" android:layout_height="44dp" android:layout_marginTop="4dp" android:layout_marginBottom="12dp" android:background="@drawable/input_field_background" android:paddingStart="12dp" android:paddingEnd="12dp" android:gravity="center_vertical" android:textColor="@android:color/darker_gray" android:textSize="14sp" tools:text="01 / 01 / 2000" />
+                </LinearLayout>
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal">
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:orientation="vertical"
+                    android:layout_marginEnd="8dp">
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Status:" android:textColor="@android:color/black" android:textSize="14sp"/>
+                    <TextView android:id="@+id/textViewDetailStatus" android:layout_width="match_parent" android:layout_height="44dp" android:layout_marginTop="4dp" android:layout_marginBottom="12dp" android:background="@drawable/input_field_background" android:paddingStart="12dp" android:paddingEnd="12dp" android:gravity="center_vertical" android:textColor="@android:color/darker_gray" android:textSize="14sp" tools:text="Active" />
+                </LinearLayout>
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:orientation="vertical"
+                    android:layout_marginStart="8dp">
+                    <LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:orientation="horizontal">
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Date Hired:" android:textColor="@android:color/black" android:textSize="14sp"/>
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text=" *" android:textColor="@android:color/holo_red_dark" android:textStyle="bold"/>
+                    </LinearLayout>
+                    <EditText
+                        android:id="@+id/textViewDetailDateHired"
+                        android:layout_width="match_parent"
+                        android:layout_height="44dp"
+                        android:layout_marginTop="4dp"
+                        android:layout_marginBottom="12dp"
+                        android:background="@drawable/input_field_background"
+                        android:drawableEnd="@android:drawable/ic_menu_my_calendar"
+                        android:focusable="false"
+                        android:hint="mm / dd / yyyy"
+                        android:paddingStart="12dp"
+                        android:paddingEnd="12dp"
+                        android:textSize="14sp"
+                        tools:text="12 / 25 / 2023"/>
+                </LinearLayout>
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal">
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:orientation="vertical"
+                    android:layout_marginEnd="8dp">
+                    <LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:orientation="horizontal">
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Assigned Project:" android:textColor="@android:color/black" android:textSize="14sp"/>
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text=" *" android:textColor="@android:color/holo_red_dark" android:textStyle="bold"/>
+                    </LinearLayout>
+                    <EditText android:id="@+id/textViewDetailProject" android:inputType="text" android:layout_width="match_parent" android:layout_height="44dp" android:layout_marginTop="4dp" android:layout_marginBottom="12dp" android:background="@drawable/input_field_background" android:paddingStart="12dp" android:paddingEnd="12dp" android:gravity="center_vertical" android:textColor="@android:color/black" android:textSize="14sp" tools:text="Project Alpha" />
+                </LinearLayout>
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:orientation="vertical"
+                    android:layout_marginStart="8dp">
+                    <LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:orientation="horizontal">
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Daily Rate:" android:textColor="@android:color/black" android:textSize="14sp"/>
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text=" *" android:textColor="@android:color/holo_red_dark" android:textStyle="bold"/>
+                    </LinearLayout>
+                    <EditText android:id="@+id/textViewDetailDailyRate" android:inputType="numberDecimal" android:layout_width="match_parent" android:layout_height="44dp" android:layout_marginTop="4dp" android:layout_marginBottom="12dp" android:background="@drawable/input_field_background" android:paddingStart="12dp" android:paddingEnd="12dp" android:gravity="center_vertical" android:textColor="@android:color/black" android:textSize="14sp" tools:text="1500.00" />
+                </LinearLayout>
+            </LinearLayout>
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="1dp"
+                android:layout_marginTop="12dp"
+                android:layout_marginBottom="16dp"
+                android:background="#E0E0E0" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center"
+                android:layout_marginBottom="16dp"
+                android:text="GOVERNMENT REMITTANCE NUMBERS"
+                android:textColor="@android:color/black"
+                android:textStyle="bold"
+                android:textSize="14sp"/>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal">
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:orientation="vertical"
+                    android:layout_marginEnd="8dp">
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="SSS No.:" android:textColor="@android:color/black" android:textSize="14sp"/>
+                    <EditText android:id="@+id/textViewDetailSss" android:inputType="text" android:layout_width="match_parent" android:layout_height="44dp" android:layout_marginTop="4dp" android:layout_marginBottom="12dp" android:background="@drawable/input_field_background" android:paddingStart="12dp" android:paddingEnd="12dp" android:gravity="center_vertical" android:textColor="@android:color/black" android:textSize="14sp" tools:text="00-0000000-0" />
+                </LinearLayout>
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:orientation="vertical"
+                    android:layout_marginStart="8dp">
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Pag-IBIG No.:" android:textColor="@android:color/black" android:textSize="14sp"/>
+                    <EditText android:id="@+id/textViewDetailPagibig" android:inputType="text" android:layout_width="match_parent" android:layout_height="44dp" android:layout_marginTop="4dp" android:layout_marginBottom="12dp" android:background="@drawable/input_field_background" android:paddingStart="12dp" android:paddingEnd="12dp" android:gravity="center_vertical" android:textColor="@android:color/black" android:textSize="14sp" tools:text="0000-0000-0000" />
+                </LinearLayout>
+            </LinearLayout>
+
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Philhealth No.:" android:textColor="@android:color/black" android:textSize="14sp"/>
+            <EditText android:id="@+id/textViewDetailPhilhealth" android:inputType="text" android:layout_width="match_parent" android:layout_height="44dp" android:layout_marginTop="4dp" android:layout_marginBottom="12dp" android:background="@drawable/input_field_background" android:paddingStart="12dp" android:paddingEnd="12dp" android:gravity="center_vertical" android:textColor="@android:color/black" android:textSize="14sp" tools:text="00-000000000-0" />
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="1dp"
+                android:layout_marginTop="12dp"
+                android:layout_marginBottom="16dp"
+                android:background="#E0E0E0" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center"
+                android:layout_marginBottom="16dp"
+                android:text="EMERGENCY CONTACT INFORMATION"
+                android:textColor="@android:color/black"
+                android:textStyle="bold"
+                android:textSize="14sp"/>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal">
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:orientation="vertical"
+                    android:layout_marginEnd="8dp">
+                    <LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:orientation="horizontal">
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Name:" android:textColor="@android:color/black" android:textSize="14sp"/>
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text=" *" android:textColor="@android:color/holo_red_dark" android:textStyle="bold"/>
+                    </LinearLayout>
+                    <EditText android:id="@+id/textViewDetailEmergencyName" android:inputType="textPersonName" android:layout_width="match_parent" android:layout_height="44dp" android:layout_marginTop="4dp" android:layout_marginBottom="12dp" android:background="@drawable/input_field_background" android:paddingStart="12dp" android:paddingEnd="12dp" android:gravity="center_vertical" android:textColor="@android:color/black" android:textSize="14sp" tools:text="Jane Doe" />
+                </LinearLayout>
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:orientation="vertical"
+                    android:layout_marginStart="8dp">
+                    <LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:orientation="horizontal">
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Contact No.:" android:textColor="@android:color/black" android:textSize="14sp"/>
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text=" *" android:textColor="@android:color/holo_red_dark" android:textStyle="bold"/>
+                    </LinearLayout>
+                    <EditText android:id="@+id/textViewDetailEmergencyContact" android:inputType="phone" android:layout_width="match_parent" android:layout_height="44dp" android:layout_marginTop="4dp" android:layout_marginBottom="12dp" android:background="@drawable/input_field_background" android:paddingStart="12dp" android:paddingEnd="12dp" android:gravity="center_vertical" android:textColor="@android:color/black" android:textSize="14sp" tools:text="+63 998 765 4321" />
+                </LinearLayout>
+            </LinearLayout>
+
+            <LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:orientation="horizontal">
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Address:" android:textColor="@android:color/black" android:textSize="14sp"/>
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text=" *" android:textColor="@android:color/holo_red_dark" android:textStyle="bold"/>
+            </LinearLayout>
+            <EditText android:id="@+id/textViewDetailEmergencyAddress" android:inputType="textPostalAddress" android:layout_width="match_parent" android:layout_height="44dp" android:layout_marginTop="4dp" android:layout_marginBottom="12dp" android:background="@drawable/input_field_background" android:paddingStart="12dp" android:paddingEnd="12dp" android:gravity="center_vertical" android:textColor="@android:color/black" android:textSize="14sp" tools:text="Cebu City, Philippines" />
+
+        </LinearLayout>
+    </ScrollView>
+
+    <!-- Fixed Button Area -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:paddingStart="20dp"
+        android:paddingEnd="20dp"
+        android:paddingBottom="20dp"
+        android:background="@drawable/dialog_footer_background"
+        android:elevation="4dp">
+
+        <Button
+            android:id="@+id/buttonUpdateEmployee"
+            android:layout_width="match_parent"
+            android:layout_height="52dp"
+            android:background="@drawable/add_button_background"
+            android:text="Update Employee"
+            android:textAllCaps="false"
+            android:textColor="@android:color/white"
+            android:textSize="16sp" />
+    </LinearLayout>
+
+</LinearLayout>

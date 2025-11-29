@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- Dashboard - NEW FIRST ITEM -->
+    <item
+        android:id="@+id/dashboardFragment"
+        android:icon="@drawable/ic_dashboard"
+        android:title="Dashboard" />
+
+    <item
+        android:id="@+id/employeeFragment"
+        android:icon="@drawable/ic_employee"
+        android:title="Employees" />
+
+    <item
+        android:id="@+id/remittancesFragment"
+        android:icon="@drawable/ic_remittances"
+        android:title="Remittances" />
+
+    <item
+        android:id="@+id/settings_nav_graph"
+        android:icon="@drawable/ic_settings"
+        android:title="Settings" />
+
+</menu>

@@ -1,0 +1,143 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Basic colors (Your Original Colors) -->
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="gray_text">#FF666666</color>
+    <color name="light_gray">#FFF5F5F5</color>
+    <color name="dark_text">#212121</color>
+    <color name="divider_color">#BDBDBD</color>
+    <color name="transparent">#00000000</color>
+
+    <!-- App specific colors (Your Original Colors) -->
+    <color name="app_background">#F5F5F5</color>
+    <color name="green_primary">#4CAF50</color>
+    <color name="blue_primary">#3F51B5</color>
+    <color name="yellow_separate">#FFFFC107</color>
+    <color name="red_inactive">#FFD32F2F</color>
+
+    <!-- Navigation colors (Your Original Colors) -->
+    <color name="bottom_nav_blue">#303F9F</color>
+    <color name="bottom_nav_inactive">#E0E0E0</color>
+    <color name="nav_bar_beige">#F5F5DC</color>
+
+    <!-- Material Design colors (Your Original Colors) -->
+    <color name="purple_200">#FFBB86FC</color>
+    <color name="purple_500">#FF6200EE</color>
+    <color name="purple_700">#FF3700B3</color>
+    <color name="teal_200">#FF03DAC5</color>
+    <color name="teal_700">#FF018786</color>
+
+    <!-- Gradient colors for progress bar (Your Original Colors) -->
+    <color name="gradient_start">#FF4CAF50</color>
+    <color name="gradient_center">#FF66BB6A</color>
+    <color name="gradient_end">#FF81C784</color>
+
+    <!-- =============================================================== -->
+    <!-- >>> COLORS NEEDED FOR THE SLIDING NAVIGATION BAR <<< -->
+    <!-- =============================================================== -->
+
+    <!-- The light grey background of the entire navigation bar. Uses your 'bottom_nav_inactive' color. -->
+    <color name="nav_bar_background">@color/bottom_nav_inactive</color>
+
+    <!-- The solid dark blue for the sliding indicator block. Uses your 'bottom_nav_blue' color. -->
+    <color name="selected_nav_color">@color/bottom_nav_blue</color>
+
+    <!-- The color for the icon and text when an item IS selected. Uses your 'white' color. -->
+    <color name="selected_nav_item_tint">@color/white</color>
+
+    <!-- The color for the icon and text when an item IS NOT selected. Uses your 'gray_text' color. -->
+    <color name="unselected_nav_item_tint">@color/gray_text</color>
+
+    <color name="selected_item_blue">#2854A9</color>
+
+    <!-- Primary Colors -->
+    <color name="primary_blue_gradient_start">#3B82F6</color> <!-- VALUE UPDATED -->
+    <color name="primary_blue_gradient_end">#3730A3</color>
+    <color name="primary_dark_blue">#1E3A8A</color>
+    <color name="primary_light_blue">#3B82F6</color>
+    <color name="accent_blue">#2563EB</color>
+
+    <!-- Secondary Colors -->
+    <color name="secondary_yellow_start">#FACC15</color>
+    <color name="secondary_yellow_end">#F59E0B</color>
+    <color name="accent_yellow">#EAB308</color>
+
+    <!-- Text Colors -->
+    <color name="text_primary">#1F2937</color> <!-- VALUE UPDATED -->
+    <color name="text_secondary">#64748B</color>
+    <color name="text_tertiary">#94A3B8</color>
+    <color name="header_text">#1A202C</color>
+
+    <!-- Background Colors -->
+    <color name="background_primary">#F8FAFC</color>
+    <color name="background_secondary">#E2E8F0</color>
+    <color name="field_background">#F8FAFC</color>
+
+    <!-- White Transparency Variations -->
+    <color name="white_transparent_98">#FAFFFFFF</color> <!-- NEW -->
+    <color name="white_transparent_95">#F2FFFFFF</color>
+    <color name="white_transparent_90">#E6FFFFFF</color>
+    <color name="white_transparent_70">#B3FFFFFF</color>
+
+    <!-- Card and Surface Colors -->
+    <color name="card_background">#FFFFFF</color>
+    <color name="surface_elevated">#FFFFFF</color>
+
+    <!-- Icon Colors -->
+    <color name="icon_primary">#475569</color>
+    <color name="icon_secondary">#64748B</color>
+
+    <!-- Status Colors -->
+    <color name="status_active_bg">#D1FAE5</color> <!-- VALUE UPDATED -->
+    <color name="status_active_text">#065F46</color> <!-- VALUE UPDATED -->
+    <color name="status_inactive_bg">#FEF3C7</color>
+    <color name="status_inactive_text">#92400E</color>
+    <color name="status_terminated_bg">#FEE2E2</color>
+    <color name="status_terminated_text">#DC2626</color>
+
+    <!-- Action Button Colors -->
+    <color name="action_button_bg">#F3F4F6</color> <!-- VALUE UPDATED -->
+    <color name="action_button_icon">#4B5563</color> <!-- VALUE UPDATED -->
+    <color name="action_button_text">#4B5563</color> <!-- NEW -->
+
+    <!-- Error and Warning Colors -->
+    <color name="error">#EF4444</color>
+    <color name="warning">#F59E0B</color>
+    <color name="success">#22C55E</color>
+
+    <!-- Divider and Border Colors -->
+    <color name="divider">#E2E8F0</color>
+    <color name="border_light">#F1F5F9</color>
+
+    <!-- Component-Specific Colors for Employee Item -->
+    <color name="id_badge_background">#E0E7FF</color> <!-- NEW -->
+    <color name="id_badge_text">#4338CA</color> <!-- NEW -->
+    <color name="hover_overlay">#1A3B82F6</color> <!-- NEW -->
+
+    <!-- Blue shades for dashboard cards -->
+    <color name="blue_dark">#1e40af</color>
+    <color name="blue_light">#dbeafe</color>
+    <color name="blue_card">#2563eb</color>
+    <color name="blue_text">#e2e8f0</color>
+
+    <!-- Green shades for dashboard cards -->
+    <color name="green_dark">#166534</color>
+    <color name="green_light">#dcfce7</color>
+    <color name="green_accent">#22c55e</color>
+
+    <!-- Orange shades for dashboard cards -->
+    <color name="orange_primary">#f59e0b</color>
+    <color name="orange_dark">#b45309</color>
+    <color name="orange_light">#fef3c7</color>
+
+    <!-- Purple shades for dashboard cards -->
+    <color name="purple_primary">#8b5cf6</color>
+    <color name="purple_dark">#6d28d9</color>
+    <color name="purple_light">#ede9fe</color>
+
+    <!-- Background gradient -->
+    <color name="background_gradient">#f8fafc</color>
+
+
+</resources>

@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="horizontal"
+    android:paddingTop="20dp"
+    android:paddingBottom="20dp"
+    android:paddingStart="14dp"
+    android:paddingEnd="14dp"
+    android:gravity="center_vertical"
+    android:background="@drawable/employee_list_item_background">
+
+    <!-- The layout_weights and textSizes now match the employee list item for perfect alignment -->
+    <TextView
+        android:id="@+id/textViewName"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="2.5"
+        android:textColor="#1E40AF"
+        android:textSize="10sp"
+        android:textStyle="bold"
+        android:fontFamily="sans-serif-medium"
+        tools:text="Charles Ambrad"/>
+
+    <TextView
+        android:id="@+id/textViewStatus"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1.2"
+        android:textColor="#1A1A1A"
+        android:textSize="10sp"
+        android:fontFamily="sans-serif"
+        tools:text="Paid" />
+
+    <TextView
+        android:id="@+id/textViewAmount"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1.8"
+        android:gravity="start"
+        android:textColor="#1A1A1A"
+        android:textSize="10sp"
+        android:fontFamily="sans-serif"
+        tools:text="₱ 1111.00"/>
+
+    <TextView
+        android:id="@+id/textViewMonthYear"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1.5"
+        android:gravity="center"
+        android:textColor="#1A1A1A"
+        android:textSize="10sp"
+        android:fontFamily="sans-serif"
+        tools:text="09/2025"/>
+</LinearLayout>

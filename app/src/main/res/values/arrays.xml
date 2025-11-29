@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- This is the array for the Status spinner -->
+    <string-array name="employee_status">
+        <item>Active</item>
+        <item>On Leave</item>
+        <item>Inactive</item>
+    </string-array>
+
+    <!-- This is the array for the Position spinner -->
+    <string-array name="employee_position">
+        <item>-- Select Position --</item>
+        <item>Engineer</item>
+        <item>Technician</item>
+        <item>Project In-Charge</item>
+        <item>Project Engineer</item>
+        <item>Office Manager</item>
+        <item>Liaison Officer</item>
+        <item>Manager</item>
+        <item>Project Manager</item>
+        <item>Document Controller</item>
+        <item>Supervisor</item>
+        <item>Safety Officer</item>
+        <item>Foreman</item>
+        <item>Lead-Man Technician</item>
+    </string-array>
+
+
+    <!-- This is the array for the Month spinner -->
+    <string-array name="months_array">
+        <item>---</item>
+        <item>January</item>
+        <item>February</item>
+        <item>March</item>
+        <item>April</item>
+        <item>May</item>
+        <item>June</item>
+        <item>July</item>
+        <item>August</item>
+        <item>September</item>
+        <item>October</item>
+        <item>November</item>
+        <item>December</item>
+    </string-array>
+
+    <!-- This is the missing array for the "Add Remittance" month dropdown -->
+    <string-array name="form_months_array">
+        <item>January</item>
+        <item>February</item>
+        <item>March</item>
+        <item>April</item>
+        <item>May</item>
+        <item>June</item>
+        <item>July</item>
+        <item>August</item>
+        <item>September</item>
+        <item>October</item>
+        <item>November</item>
+        <item>December</item>
+    </string-array>
+
+    <!-- This array is for the dynamic "Remittances to pay" dropdowns -->
+    <string-array name="remittance_types_array">
+        <item>Pag-IBIG</item>
+        <item>SSS</item>
+        <item>PhilHealth</item>
+    </string-array>
+
+    <!-- This is the array for the Year spinner (you can adjust the years) -->
+    <string-array name="years_array">
+        <item>----</item>
+        <item>2025</item>
+        <item>2024</item>
+        <item>2023</item>
+        <item>2022</item>
+        <item>2021</item>
+        <item>2020</item>
+        <item>2019</item>
+        <item>2018</item>
+        <item>2017</item>
+        <item>2016</item>
+        <item>2015</item>
+        <item>2014</item>
+    </string-array>
+</resources>

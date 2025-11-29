@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="horizontal"
+    android:background="@drawable/employee_list_item_background"
+    android:paddingTop="20dp"
+    android:paddingBottom="20dp"
+    android:paddingStart="14dp"
+    android:paddingEnd="14dp">
+
+    <TextView
+        android:id="@+id/textViewName"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="2.5"
+        android:text="Employee Name"
+        android:textColor="#1E40AF"
+        android:textSize="14sp"
+        android:textStyle="bold"
+        android:fontFamily="sans-serif-medium" />
+
+    <TextView
+        android:id="@+id/textViewPosition"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="2.2"
+        android:text="Position"
+        android:textColor="#1A1A1A"
+        android:textSize="14sp"
+        android:fontFamily="sans-serif" />
+
+    <TextView
+        android:id="@+id/textViewStatus"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1.2"
+        android:text="Active"
+        android:gravity="center"
+        android:textColor="#1A1A1A"
+        android:textSize="14sp"
+        android:fontFamily="sans-serif" />
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/buttonAction"
+        android:layout_width="0dp"
+        android:layout_height="36dp"
+        android:layout_weight=".5"
+        android:textSize="10sp"
+        android:textColor="#4B5563"
+        android:fontFamily="sans-serif-medium"
+        android:letterSpacing="0.05"
+        app:icon="@drawable/ic_archive"
+        app:iconGravity="textStart"
+        app:iconTint="#4B5563"
+        app:iconPadding="0dp"
+        app:cornerRadius="8dp"
+        app:strokeColor="#D1D5DB"
+        app:strokeWidth="1dp"
+        app:backgroundTint="#F3F4F6"
+        app:elevation="0dp"
+        style="@style/Widget.MaterialComponents.Button.OutlinedButton" />
+
+</LinearLayout>

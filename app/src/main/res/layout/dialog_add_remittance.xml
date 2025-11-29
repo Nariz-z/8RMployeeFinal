@@ -1,0 +1,153 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:padding="24dp"
+    android:background="@android:color/white">
+
+    <TextView
+        android:id="@+id/tvTitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="ADD REMITTANCES"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        android:textColor="@android:color/black"
+        android:layout_centerHorizontal="true"
+        android:layout_marginBottom="24dp"/>
+
+    <TextView
+        android:id="@+id/labelName"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Name:"
+        android:textColor="@android:color/black"
+        android:layout_below="@id/tvTitle"/>
+
+    <Spinner
+        android:id="@+id/spinnerName"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:layout_below="@id/labelName"
+        android:layout_marginTop="8dp"
+        android:background="#E0E0E0"
+        android:paddingStart="12dp"
+        android:paddingEnd="12dp"/>
+
+    <TextView
+        android:id="@+id/labelMonthCovered"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Month Covered:"
+        android:textColor="@android:color/black"
+        android:layout_below="@id/spinnerName"
+        android:layout_marginTop="16dp"/>
+
+    <EditText
+        android:id="@+id/etMonthCovered"
+        android:layout_width="0dp"
+        android:layout_height="48dp"
+        android:layout_below="@id/labelMonthCovered"
+        android:layout_alignParentStart="true"
+        android:layout_toStartOf="@+id/guideline"
+        android:layout_marginTop="8dp"
+        android:layout_marginEnd="8dp"
+        android:background="#E0E0E0"
+        android:hint="Select Month"
+        android:paddingStart="12dp"
+        android:paddingEnd="12dp"
+        android:focusable="false"/>
+
+    <androidx.constraintlayout.widget.Guideline
+        android:id="@+id/guideline"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:layout_centerHorizontal="true"/>
+
+    <TextView
+        android:id="@+id/labelYearCovered"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Year Covered:"
+        android:textColor="@android:color/black"
+        android:layout_below="@id/spinnerName"
+        android:layout_toEndOf="@id/guideline"
+        android:layout_marginStart="8dp"
+        android:layout_marginTop="16dp"/>
+
+    <EditText
+        android:id="@+id/etYearCovered"
+        android:layout_width="0dp"
+        android:layout_height="48dp"
+        android:layout_below="@id/labelYearCovered"
+        android:layout_toEndOf="@id/guideline"
+        android:layout_alignParentEnd="true"
+        android:layout_marginTop="8dp"
+        android:layout_marginStart="8dp"
+        android:background="#E0E0E0"
+        android:hint="Select Year"
+        android:paddingStart="12dp"
+        android:paddingEnd="12dp"
+        android:focusable="false"/>
+
+    <TextView
+        android:id="@+id/labelRemittancesToPay"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Remittances to pay:"
+        android:textColor="@android:color/black"
+        android:layout_below="@id/etMonthCovered"
+        android:layout_marginTop="16dp"/>
+
+    <Spinner
+        android:id="@+id/spinnerRemittances"
+        android:layout_width="0dp"
+        android:layout_height="48dp"
+        android:layout_below="@id/labelRemittancesToPay"
+        android:layout_alignParentStart="true"
+        android:layout_toStartOf="@+id/guideline"
+        android:layout_marginTop="8dp"
+        android:layout_marginEnd="8dp"
+        android:background="#E0E0E0"
+        android:paddingStart="12dp"
+        android:paddingEnd="12dp"/>
+
+    <TextView
+        android:id="@+id/labelInputAmount"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Input Amount:"
+        android:textColor="@android:color/black"
+        android:layout_below="@id/etMonthCovered"
+        android:layout_toEndOf="@id/guideline"
+        android:layout_marginStart="8dp"
+        android:layout_marginTop="16dp"/>
+
+    <EditText
+        android:id="@+id/etInputAmount"
+        android:layout_width="0dp"
+        android:layout_height="48dp"
+        android:layout_below="@id/labelInputAmount"
+        android:layout_toEndOf="@id/guideline"
+        android:layout_alignParentEnd="true"
+        android:layout_marginTop="8dp"
+        android:layout_marginStart="8dp"
+        android:background="#E0E0E0"
+        android:inputType="numberDecimal"
+        android:hint="0.00"
+        android:paddingStart="12dp"
+        android:paddingEnd="12dp"/>
+
+    <Button
+        android:id="@+id/btnAdd"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="ADD"
+        android:backgroundTint="#304FFE"
+        android:textColor="@android:color/white"
+        android:layout_below="@id/spinnerRemittances"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="32dp"/>
+
+</RelativeLayout>

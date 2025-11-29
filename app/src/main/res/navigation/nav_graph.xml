@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/dashboardFragment">
+
+
+    <!-- Dashboard Fragment - START DESTINATION -->
+    <fragment
+        android:id="@+id/dashboardFragment"
+        android:name="com.example.a8rmployeefinal.ui.Dashboard.DashboardFragment"
+        android:label="Dashboard"
+        tools:layout="@layout/fragment_dashboard" />
+
+    <!-- This ID matches the menu item -->
+    <fragment
+        android:id="@+id/employeeFragment"
+        android:name="com.example.a8rmployeefinal.Navigation.EmployeeFragment"
+        android:label="Employees"
+        tools:layout="@layout/fragment_employee">
+        <action
+            android:id="@+id/action_employeeFragment_to_employeeDetailsFragment"
+            app:destination="@id/employeeDetailsFragment" />
+        <action
+            android:id="@+id/action_employeeFragment_to_addEmployeeFragment"
+            app:destination="@id/addEmployeeFragment" />
+    </fragment>
+
+    <!-- This ID matches the menu item -->
+    <fragment
+        android:id="@+id/remittancesFragment"
+        android:name="com.example.a8rmployeefinal.ui.Remittances.RemittancesFragment"
+        android:label="Remittances"
+        tools:layout="@layout/fragment_remittances" />
+
+    <!-- This ID matches the menu item -->
+    <navigation
+        android:id="@+id/settings_nav_graph"
+        app:startDestination="@id/settingsFragment">
+
+        <fragment
+            android:id="@+id/settingsFragment"
+            android:name="com.example.a8rmployeefinal.ui.Settings.SettingsFragment"
+            android:label="Settings"
+            tools:layout="@layout/fragment_settings">
+            <action
+                android:id="@+id/action_settingsFragment_to_overviewFragment"
+                app:destination="@id/overviewFragment" />
+
+            <!-- START: CORRECTED ACTION -->
+            <!-- The ID and destination have been updated to point directly to the changelog -->
+            <action
+                android:id="@+id/action_settingsFragment_to_modificationsFragment"
+                app:destination="@id/modificationsFragment" />
+            <!-- END: CORRECTED ACTION -->
+
+            <action
+                android:id="@+id/action_settingsFragment_to_archiveFragment"
+                app:destination="@id/archiveEmployeeFragment" />
+        </fragment>
+
+        <fragment
+            android:id="@+id/overviewFragment"
+            android:name="com.example.a8rmployeefinal.Navigation.OverviewFragment"
+            android:label="Company Overview"
+            tools:layout="@layout/fragment_overview" />
+
+        <!-- START: CORRECTED FRAGMENT DESTINATION -->
+        <!-- The old 'logsFragment' has been replaced with the direct 'modificationsFragment' destination -->
+        <fragment
+            android:id="@+id/modificationsFragment"
+            android:name="com.example.a8rmployeefinal.ui.Modifications.ModificationsFragment"
+            android:label="Changelog"
+            tools:layout="@layout/fragment_modifications" />
+        <!-- END: CORRECTED FRAGMENT DESTINATION -->
+
+        <fragment
+            android:id="@+id/archiveEmployeeFragment"
+            android:name="com.example.a8rmployeefinal.ui.Archive.ArchiveEmployeeFragment"
+            android:label="Archived Employees"
+            tools:layout="@layout/fragment_archive_employee" />
+    </navigation>
+
+
+    <!-- Other Destinations (Dialogs, etc.) -->
+    <dialog
+        android:id="@+id/addEmployeeFragment"
+        android:name="com.example.a8rmployeefinal.ui.Employee.AddEmployeeDialogFragment"
+        android:label="Add Employee Dialog"
+        tools:layout="@layout/fragment_add_employee" />
+
+    <dialog
+        android:id="@+id/employeeDetailsFragment"
+        android:name="com.example.a8rmployeefinal.Navigation.EmployeeDetailsDialogFragment"
+        android:label="Employee Details Dialog"
+        tools:layout="@layout/fragment_employee_detail_dialog">
+        <argument
+            android:name="employee_object"
+            app:argType="com.example.a8rmployeefinal.Model.Employee" />
+        <action
+            android:id="@+id/action_employeeDetailsFragment_to_editEmployeeFragment"
+            app:destination="@id/editEmployeeFragment" />
+    </dialog>
+
+    <fragment
+        android:id="@+id/editEmployeeFragment"
+        android:name="com.example.a8rmployeefinal.Navigation.EditEmployeeFragment"
+        android:label="Edit Employee"
+        tools:layout="@layout/fragment_edit_employee" >
+        <argument
+            android:name="employee_object"
+            app:argType="com.example.a8rmployeefinal.Model.Employee" />
+    </fragment>
+
+</navigation>
